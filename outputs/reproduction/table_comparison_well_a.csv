@@ -1,0 +1,25 @@
+snr,parameter,paper_percent,reproduced_percent,difference_percent
+1e5,P-wave velocity,71.0,66.2,-4.8
+1e5,S-wave velocity,66.0,60.6,-5.4
+1e5,Density,58.0,55.1,-2.9
+1e5,Acoustic impedance,79.0,72.4,-6.6
+1e5,Shear impedance,75.0,66.6,-8.4
+1e5,Vp/Vs ratio,78.0,70.0,-8.0
+15,P-wave velocity,37.0,38.2,1.2
+15,S-wave velocity,20.0,20.2,0.2
+15,Density,12.0,13.6,1.6
+15,Acoustic impedance,46.0,48.8,2.8
+15,Shear impedance,26.0,27.4,1.4
+15,Vp/Vs ratio,39.0,41.0,2.0
+5,P-wave velocity,33.0,32.2,-0.8
+5,S-wave velocity,11.0,12.0,1.0
+5,Density,8.0,9.3,1.3
+5,Acoustic impedance,40.0,39.6,-0.4
+5,Shear impedance,11.0,15.2,4.2
+5,Vp/Vs ratio,30.0,31.0,1.0
+1,P-wave velocity,21.0,22.5,1.5
+1,S-wave velocity,3.0,5.1,2.1
+1,Density,4.0,5.1,1.1
+1,Acoustic impedance,25.0,26.8,1.8
+1,Shear impedance,3.0,5.6,2.6
+1,Vp/Vs ratio,17.0,19.6,2.6
